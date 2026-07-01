@@ -1,0 +1,38 @@
+{
+  "verified_hosts": [
+    {
+      "pan": "ABCPS1234D",
+      "name": "Rahul Sharma",
+      "aadhaar_last4": "4521"
+    },
+    {
+      "pan": "DKJPM5678F",
+      "name": "Priya Mehta",
+      "aadhaar_last4": "8832"
+    },
+    {
+      "pan": "FGHAP2345K",
+      "name": "Amit Patel",
+      "aadhaar_last4": "1193"
+    },
+    {
+      "pan": "LMNSR6789P",
+      "name": "Sunita Rao",
+      "aadhaar_last4": "7712"
+    },
+    {
+      "pan": "QRSVN9012R",
+      "name": "Vikram Nair",
+      "aadhaar_last4": "3341"
+    }
+  ],
+  "known_fake_pans": ["AAAAA0000A","BBBBB1111B","XXXXX9999X"],
+  "fraud_keywords": [
+    "advance payment","security deposit before visit",
+    "pay before booking","send money first","upi advance",
+    "registration fee","token amount first","paytm advance",
+    "no refund","non refundable token","pay 50% now",
+    "whatsapp to confirm","call to book","direct booking only",
+    "cash only","no airbnb","bypass platform","outside airbnb"
+  ]
+}
