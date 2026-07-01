@@ -246,6 +246,4 @@ B.Tech IT
 [github.com/Ramprasadlondhe2005](https://github.com/Ramprasadlondhe2005)  
 [ramprasadlondhe24@gmail.com](mailto:ramprasadlondhe24@gmail.com)
 
----
 
-*Built to pitch Airbnb's Trust & Safety team — solving a real problem with a real solution.*
